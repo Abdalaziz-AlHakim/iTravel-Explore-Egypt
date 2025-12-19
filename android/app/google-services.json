@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "88751797922",
+    "project_id": "itravel-3497e",
+    "storage_bucket": "itravel-3497e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88751797922:android:778aefb9c99e54c94509fb",
+        "android_client_info": {
+          "package_name": "aast.tourist.itravel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ-xycQJIjToCdQfXrKUSgjEiydMHgdQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
